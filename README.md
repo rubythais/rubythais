@@ -22,7 +22,7 @@ Também tenho paixão por **audiovisual e design**, então mergulho nesses dois 
 
 ## <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmk4ZmJpMHBvem1lOTdkOWZ6aXJwbzE0MXFhaHh0b3J0enRqM2twZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/ik17AGGKTT8LnbZ2lX/giphy.gif" width="30px" alt=""> Formação e experiência
 
-- Graduanda em **Análise e Desenvolvimento de Sistemas** · IFRN
+- Graduanda em **Análise e Desenvolvimento de Sistemas** 
 - Técnica em **Sistemas de Energias Renováveis**
 - Bolsista em **Processos e desenvolvimento Fluig** · Strategi Consultoria
 
