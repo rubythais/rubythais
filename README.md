@@ -1,23 +1,20 @@
-<!-- Topo -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=5b89b9&height=120&section=header" alt=""/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=7c4ddb&height=120&section=header" alt="">
 
 <h1 align="center">Olá! Eu sou <a href="https://github.com/rubythais">Tâmara Thaís :)</a></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=5B89B9&center=true&vCenter=true&width=560&lines=Desenvolvedora+Fluig+na+Strategi+Consultoria;Estudante+de+ADS+no+IFRN;C%C3%B3digo%2C+design+e+audiovisual" alt="Desenvolvedora Fluig, estudante de ADS no IFRN, código, design e audiovisual">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=A675FF&center=true&vCenter=true&width=560&lines=Desenvolvedora+Fluig+na+Strategi+Consultoria;Estudante+de+ADS+no+IFRN;C%C3%B3digo%2C+design+e+audiovisual" alt="Desenvolvedora Fluig na Strategi Consultoria, estudante de ADS no IFRN. Código, design e audiovisual">
 </p>
 
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" width="380px" align="right">
-
----
+<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um notebook com código" width="380px" align="right">
 
 ## <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ejk4bHB6YWwxNDM3dDE1N2o5czl4eHNrdHZoeWd2dTM5bjV1M2YweSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/lcTk4LbyFnjJ2hxm3g/giphy.gif" width="30px" alt=""> Sobre mim
 
 Sou desenvolvedora em Natal/RN e estudante de **Análise e Desenvolvimento de Sistemas** no IFRN.
 
-Hoje sou **bolsista na área de Processos da Strategi Consultoria**, onde transformo processos de empresas em soluções no **Fluig**: formulários, datasets, widgets, fluxos BPMN e integrações.
+Atuo como **bolsista na área de Processos na Strategi Consultoria**, desenvolvendo no **Fluig**: formulários, datasets, widgets, processos BPMN e integrações.
 
-Também sou apaixonada por **design e audiovisual**, e levo esse olhar para cada tela que construo.
+Também tenho paixão por **audiovisual e design**, então mergulho nesses dois mundos!
 
 <br clear="both">
 
@@ -33,42 +30,48 @@ Também sou apaixonada por **design e audiovisual**, e levo esse olhar para cada
 
 ## <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YTVlODhjaWdndmpieTIyZjZtc3BtdTY5b2R2NTBtdm81bjVva2tmOCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/rrFjU1zURn1brERAQg/giphy.gif" width="30px" alt=""> Ferramentas e tecnologias
 
-<table>
-  <tr>
-    <td><strong>Front-end</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js,vue,nextjs,tailwind" alt="html, css, js, vue, nextjs, tailwind"></td>
-  </tr>
-  <tr>
-    <td><strong>Back-end e dados</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=java,python,django,postgres" alt="java, python, django, postgres"></td>
-  </tr>
-  <tr>
-    <td><strong>Processos e integrações</strong></td>
-    <td><img src="https://img.shields.io/badge/Fluig%20TOTVS-5b89b9?style=for-the-badge" alt="Fluig TOTVS"> <img src="https://img.shields.io/badge/BPMN-5b89b9?style=for-the-badge" alt="BPMN"> <img src="https://img.shields.io/badge/SQL-5b89b9?style=for-the-badge" alt="SQL"> <img src="https://img.shields.io/badge/APIs%20REST-5b89b9?style=for-the-badge" alt="APIs REST"></td>
-  </tr>
-  <tr>
-    <td><strong>Nuvem e deploy</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,docker,githubactions,vercel" alt="aws, docker, githubactions, vercel"></td>
-  </tr>
-  <tr>
-    <td><strong>Design</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=figma" alt="figma"></td>
-  </tr>
-  <tr>
-    <td><strong>Dia a dia</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,linux" alt="git, github, vscode, eclipse, linux"><br><img src="https://img.shields.io/badge/Bruno-5b89b9?style=for-the-badge&logo=bruno&logoColor=white" alt="Bruno"> <img src="https://img.shields.io/badge/ClickUp-5b89b9?style=for-the-badge&logo=clickup&logoColor=white" alt="ClickUp"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/tecnologias/fluig.svg" width="88" alt="Fluig">
+  <img src="./assets/tecnologias/bpmn.svg" width="88" alt="BPMN">
+  <img src="./assets/tecnologias/sql.svg" width="88" alt="SQL">
+  <img src="./assets/tecnologias/api-rest.svg" width="88" alt="API REST">
+  <img src="./assets/tecnologias/html.svg" width="88" alt="HTML">
+  <img src="./assets/tecnologias/css.svg" width="88" alt="CSS">
+  <img src="./assets/tecnologias/javascript.svg" width="88" alt="JavaScript">
+  <img src="./assets/tecnologias/vue.svg" width="88" alt="Vue">
+  <img src="./assets/tecnologias/next-js.svg" width="88" alt="Next.js">
+  <img src="./assets/tecnologias/tailwind.svg" width="88" alt="Tailwind">
+  <img src="./assets/tecnologias/java.svg" width="88" alt="Java">
+  <img src="./assets/tecnologias/python.svg" width="88" alt="Python">
+  <img src="./assets/tecnologias/django.svg" width="88" alt="Django">
+  <img src="./assets/tecnologias/postgresql.svg" width="88" alt="PostgreSQL">
+  <img src="./assets/tecnologias/aws.svg" width="88" alt="AWS">
+  <img src="./assets/tecnologias/docker.svg" width="88" alt="Docker">
+  <img src="./assets/tecnologias/github-actions.svg" width="88" alt="GitHub Actions">
+  <img src="./assets/tecnologias/vercel.svg" width="88" alt="Vercel">
+  <img src="./assets/tecnologias/figma.svg" width="88" alt="Figma">
+  <img src="./assets/tecnologias/git.svg" width="88" alt="Git">
+  <img src="./assets/tecnologias/github.svg" width="88" alt="GitHub">
+  <img src="./assets/tecnologias/vs-code.svg" width="88" alt="VS Code">
+  <img src="./assets/tecnologias/eclipse.svg" width="88" alt="Eclipse">
+  <img src="./assets/tecnologias/linux.svg" width="88" alt="Linux">
+  <img src="./assets/tecnologias/bruno.svg" width="88" alt="Bruno">
+  <img src="./assets/tecnologias/clickup.svg" width="88" alt="ClickUp">
+</p>
+
+---
+
+<!-- Atualizado todo dia por .github/workflows/estatisticas.yml -->
+<img width="100%" src="./assets/estatisticas.svg" alt="Minhas contribuições no GitHub no último ano e as linguagens dos meus repositórios">
 
 ---
 
 ## <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ejk4bHB6YWwxNDM3dDE1N2o5czl4eHNrdHZoeWd2dTM5bjV1M2YweSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/BCuhVJrGxNNsSCHglI/giphy.gif" width="30px" alt=""> Redes para contato
 
 <p align="left">
-  <a href="mailto:t.thais@escolar.ifrn.edu.br"><img src="https://img.shields.io/badge/Email-5b89b9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.instagram.com/thaissruby/"><img src="https://img.shields.io/badge/Instagram-5b89b9?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.linkedin.com/in/t%C3%A2mara-thais-97b509302/"><img src="https://img.shields.io/badge/LinkedIn-5b89b9?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEgOGg0LjV2MTVIMXpNMy4yIDFhMi42IDIuNiAwIDEgMSAwIDUuMiAyLjYgMi42IDAgMCAxIDAtNS4yek04LjUgOGg0LjN2Mi4xYy43LTEuMyAyLjItMi41IDQuNC0yLjUgNC43MDAgMCA1LjgwMCAzIDUuODAwIDdWMjNoLTQuNTAwdi03LjYwMGMwLTEuOTAwLS4xLTMuOTAwLTIuNTAwLTMuOTAwcy0yLjkwMCAxLjgwMC0yLjkwMCAzLjgwMFYyM0g4LjUwMHoiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:t.thais@escolar.ifrn.edu.br"><img src="https://img.shields.io/badge/Email-7c4ddb?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.instagram.com/thaissruby/"><img src="https://img.shields.io/badge/Instagram-7c4ddb?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.linkedin.com/in/t%C3%A2mara-thais-97b509302/"><img src="https://img.shields.io/badge/LinkedIn-7c4ddb?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEgOGg0LjV2MTVIMXpNMy4yIDFhMi42IDIuNiAwIDEgMSAwIDUuMiAyLjYgMi42IDAgMCAxIDAtNS4yek04LjUgOGg0LjN2Mi4xYy43LTEuMyAyLjItMi41IDQuNC0yLjUgNC43MDAgMCA1LjgwMCAzIDUuODAwIDdWMjNoLTQuNTAwdi03LjYwMGMwLTEuOTAwLS4xLTMuOTAwLTIuNTAwLTMuOTAwcy0yLjkwMCAxLjgwMC0yLjkwMCAzLjgwMFYyM0g4LjUwMHoiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-<!-- Rodapé -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=5b89b9&height=120&section=footer" alt=""/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=7c4ddb&height=120&section=footer" alt="">
